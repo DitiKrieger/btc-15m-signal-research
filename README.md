@@ -4,9 +4,9 @@ Research project on BTCUSDT 15m: does a big-candle signal or a logistic regressi
 ## Data
 - BTCUSDT perpetual futures (Bybit), 15-minute candles
 - March 2020 – October 2026, ~231k candles
-- Downloaded with `ByBit_DownlaodingData.py` (the CSV is not included in this repo)
+- Downloaded with `ByBit_DownloadingData.py` (the CSV is not included in this repo)
 
-## Part 1: Big-candle signal (`idee_test.py`)
+## Part 1: Big-candle signal (`big_candle_test.py`)
 **Idea:** After an unusually big candle, does the price keep moving in the same direction?
 
 **Setup**
@@ -61,15 +61,15 @@ The more confident the model is, the higher both the win and loss rates get, and
 ## Files
 | File | Purpose |
 |---|---|
-| `ByBit_DownlaodingData.py` | Downloads the 15m candles from Bybit |
+| `ByBit_DownloadingData.py` | Downloads the 15m candles from Bybit |
 | `indicators.py` | Indicator functions and feature normalization |
-| `idee_test.py` | Part 1: big-candle signal |
+| `big_candle_test.py` | Part 1: big-candle signal |
 | `ML_LR.py` | Part 2: logistic regression |
 
 ## How to run
 ```bash
 pip install pandas numpy scipy matplotlib scikit-learn pybit
 python ByBit_DownlaodingData.py   # creates btcusdt_15m.csv
-python idee_test.py
+python big_candle_test.py
 python ML_LR.py
 ```
