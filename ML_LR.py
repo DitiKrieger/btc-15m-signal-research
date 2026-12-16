@@ -51,6 +51,8 @@ data = df.dropna(subset=["target"])
 raw = ["startTime", "open", "high", "low", "close", "volume", "turnover"]
 X = data.drop(columns=raw + ["target"], errors="ignore")
 y = data["target"].astype(int)
+print(X.shape)
+print(y.shape)
 
 # Split by time (no shuffling)
 split = int(len(data) * 0.8)
