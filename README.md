@@ -69,7 +69,7 @@ The more confident the model is, the higher both the win and loss rates get, and
 ## How to run
 ```bash
 pip install pandas numpy scipy matplotlib scikit-learn pybit
-python ByBit_DownlaodingData.py   # creates btcusdt_15m.csv
+python ByBit_DownloadingData.py   # creates btcusdt_15m.csv
 python big_candle_test.py
 python ML_LR.py
 ```
